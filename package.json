@@ -1,0 +1,35 @@
+{
+  "name": "un-stats",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Country-by-country CO2, energy and renewables, rebuilt for the browser from a 2016 class project.",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "predev": "node scripts/sync-site.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/sync-site.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "d3-geo": "^3",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "topojson-client": "^3"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/topojson-client": "^3",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5",
+    "vitest": "^3",
+    "world-atlas": "^2"
+  }
+}
