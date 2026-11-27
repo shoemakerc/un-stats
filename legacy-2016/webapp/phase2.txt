@@ -1,0 +1,38 @@
+CREATE TABLE stats (
+	id SERIAL,
+	country_name TEXT,
+	CO2_emissions REAL,
+	energy_supply INT,
+	percent_renewable REAL,
+	PRIMARY KEY(id)
+);
+
+SYNOPSIS: Get all countries with all their associated data
+QUERY (GET): /stats/countries/
+RESPONSE: a list of dictionaries, each of which describes one country's relevant energy and emissions data,
+dictionary keys are 'country_name', 'CO2_emissions', 'energy_supply', and 'percent_renewable'.
+EXAMPLE: http://unstats.com/stats/countries/
+[{'country_name':'Afghanistan', 'CO2_emissions':12.25, 'energy_supply':321, 'percent_renewable':78.67},
+ {'country_name':'Albania', 'CO2_emissions':4.67, 'energy_supply':102, 'percent_renewable':100.0}, etc.]
+
+SYNOPSIS: Get a specific country and all of its associated data.
+QUERY (GET): /stats/<country_name>/
+RESPONSE: a single dictionary containing keys 'country_name', 'CO2_emissions', 'energy_supply', and 'percent_renewable'.
+EXAMPLE: http://unstats.com/stats/Afghanistan/
+{'country_name':'Afghanistan', 'CO2_emissions':12.25, 'energy_supply':321, 'percent_renewable':78.67}
+
+ SYNOPSIS: get a list of all countries and associated emissions data
+ QUERY: (GET): /stats/emissions/
+ RESPONSE: a list of dictionaries, each of which describes one country's emissions data,
+ dictionary keys are 'country_name', 'CO2_emissions'
+ EXAMPLE: https://unstats.com/stats/emissions
+ [{'country_name':'Afghanistan', 'CO2_emissions':12.25},
+ {'country_name':'Albania', 'CO2_emissions':4.67}, etc.]
+
+ SYNOPSIS: get a list of all countries and associated energy data
+ QUERY: (GET): /stats/energy/
+ RESPONSE: a list of dictionaries, each of which describes one country's energy data,
+ dictionary keys are 'country_name', 'energy_supply', 'percent_renewable'
+ EXAMPLE: https://unstats.com/stats/energy
+ [{'country_name':'Afghanistan', 'energy_supply':321, 'percent_renewable':78.67},
+ {'country_name':'Albania', 'energy_supply':102, 'percent_renewable':'100.00'}, etc.]

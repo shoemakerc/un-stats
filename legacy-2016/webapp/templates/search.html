@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- search.html by Ian Kapelke, Chris Shoemaker, Joyce Domogalla -->
+<html>
+<head>
+    <title>Search Results</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='search.css') }}">
+    <script type="text/javascript" src="{{ url_for('static', filename='search.js') }}"></script>
+</head>
+
+<body onload="onLoad('{{args}}')">
+
+<h1><a href="/">Home</a>
+    <a href="/compare/">Compare</a>
+    <a href="/graph/">Graphs</a>
+    <a href="/tables/">Tables</a>
+    <input id="name" placeholder="Search country" type="text" onkeypress="onKeyPress(event)"/>
+    <button onclick="onSubmitButton()">Submit</button></h1>
+
+<p id="heading">Here are environmental statistics for {{args}}:</p>
+
+<div id="stats">
+    <p id="message"></p>
+    <p id="country"></p>
+    <p id="CO2"></p>
+    <p id="energy"></p>
+    <p id="percent"></p>
+</div>
+
+</body>
+</hmtl>

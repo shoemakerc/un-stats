@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- table.html, Ian Kapelke, Joyce Domogalla, Chris Shoemaker -->
+<html>
+<head>
+    <title>All Data in Tables</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='table.css') }}" />
+    <script type="text/javascript" src="{{ url_for('static', filename='table.js') }}"></script>
+</head>
+<body onload="onChange()">
+<<<<<<< HEAD
+<h1><a href="http://thacker.mathcs.carleton.edu:5120/">Home</a>
+        <a href="http://thacker.mathcs.carleton.edu:5120/compare/">Compare</a>
+        <a href="http://thacker.mathcs.carleton.edu:5120/graph/">Graphs</a>
+        <a href="http://thacker.mathcs.carleton.edu:5120/tables/">Tables</a>
+=======
+<h1><a href="/">Home</a>
+    <a href="/compare/">Compare</a>
+    <a href="/graph/">Graphs</a>
+    <a href="/tables/">Tables</a>
+>>>>>>> 9c0f7bfaefd65c6dfac0733f588202aea20d1f21
+    <input id="name" placeholder="Search country" type="text" onkeypress="onKeyPress(event)"/>
+    <button onclick="onSubmitButton()">Submit</button></h1>
+<div id="bodyCenter">
+<h2>Master tables for UN Environmental Statistics by Country</h2>
+
+<p>Using the drop-down bar, please select the order you want the data
+  to be sorted.</p>
+    
+<select id="dropdown" onchange="onChange()">
+      <option selected="selected">Alphabetically</option>
+      <option>Highest Percentage of Emissions</option>
+      <option>Highest Percentage of Renewable Energy</option>
+      <option>Highest Percentage of Energy Consumed</option>
+</select>
+</div>
+<br></br>
+<table id = "results_table" style="margin: 0px auto;"></table>
+
+</body>
+</hmtl>

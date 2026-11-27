@@ -1,0 +1,55 @@
+body {
+  background: #d3d3d3;
+  margin: 10px;
+  padding: 10px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  color: brown;
+}
+
+#bodyCenter{
+    text-align: center;
+}
+
+h2 {
+  text-align: center;
+  color: #3300ff;
+  font-size: 2.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bolder
+}
+
+p {
+  text-align: center;
+  color: #660000;
+  font-size: 1.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bolder
+}
+
+#dropdown {
+  text-align: center;
+}
+
+button {
+  width: 5%;
+  background-color: #4caf50;
+  border-radius: 20px;
+  text-align: center;
+  display: inline-block;
+  color: white;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+
+#name {
+  width: 17%;
+}

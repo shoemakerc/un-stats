@@ -1,0 +1,70 @@
+/*
+   For use with homepage.html
+   Ian Kapelke, Chris Shoemaker, Joyce Domogalla
+*/
+
+body {
+  background: #d3d3d3;
+  margin: 10px;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  color: brown;
+}
+
+#headbox {
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 30%;
+  border-radius: 20px;
+  float:center;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-size: 4em;
+  color: yellow;
+  font-weight: bolder;
+  text-align: center;
+  background-color: green;
+}
+
+h2 {
+  text-align: center;
+  color: #3300ff;
+  font-size: 2.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bolder
+}
+
+h3 {
+  text-align: center;
+  color: #660000;
+  font-size: 1.5em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bolder
+}
+
+div {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+#name1, #name2 {
+  width: 17%;
+}
+
+button {
+  width: 5%;
+  background-color: #4caf50;
+  border-radius: 20px;
+  text-align: center;
+  display: inline-block;
+  color: white;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+}

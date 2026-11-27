@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- homepage.html, Ian Kapelke, Joyce Domogalla, Chris Shoemaker -->
+<html>
+<head>
+    <title>Home -- UN Environmental Statistics</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='homepage.css') }}" />
+    <script type="text/javascript" src="{{ url_for('static', filename='homepage.js') }}"></script>
+</head>
+<body onload="onChange()">
+<h1><a href="/">Home</a>
+    <a href="/compare/">Compare</a>
+    <a href="/graph/">Graphs</a>
+    <a href="/tables/">Tables</a>
+    
+    <input id="name1" placeholder="Search country" type="text" onkeypress="onKeyPress1(event)"/>
+    <button id = "button1" onclick="onSubmitButton1()">Submit</button></h1>
+
+  <div id="headbox">Welcome to UN Stats!</div>
+  <p></p>
+
+  <h2>Easily Browse Environmental Statistics Now!</h2>
+
+  <h3>Enter a country in the search bar below</h3>
+
+  <p><input id="name2" placeholder="Search country (e.g. France)" type="text" onkeypress="onKeyPress2(event)"/>
+    <button id = "button2" onclick="onSubmitButton2()">Submit</button>
+  </p>
+
+  <div id = "map">
+    <img src="http://cs.wellesley.edu/~tanner10/world-maps/world-map-background.jpg" height = "390" width = "780">
+  </div>
+
+</body>
+</html>

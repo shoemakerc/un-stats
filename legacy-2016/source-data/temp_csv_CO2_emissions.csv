@@ -1,0 +1,215 @@
+serial,name,co2,energy,percent
+1,Afghanistan,12.25,321,78.67
+2,Albania,4.67,102,100
+3,Algeria,121.76, 1 959,0.55
+4,Andorra,0.49,9,88.7
+5,Angola,29.71,642,70.91
+6,Anguilla,0.14,2,0
+7,Antigua and Barbuda,0.51,8,0
+8,Argentina,190.03, 3 378,24.06
+9,Armenia,4.96,143,28.24
+10,Aruba,2.44,12,14.87
+11,Australia,398.16, 5 386,11.81
+12,Austria,70.35, 1 391,72.45
+13,Azerbaijan,33.46,567,6.38
+14,Bahamas,1.91,45,0
+15,Bahrain,23.44,574,0
+16,Bangladesh,57.07, 1 625,1.97
+17,Barbados,1.57,19,0
+18,Belarus,55.38, 1 142,0.46
+19,Belgium,104.27, 2 338,9.96
+20,Belize,0.55,13,64.69
+21,Benin,4.99,170,0
+22,Bermuda,0.39,6,0
+23,Bhutan,0.56,63,100
+24,Bolivia (Plurinational State of),16.12,336,31.48
+25,Bosnia and Herzegovina,23.75,266,41.46
+26,Botswana,4.86,86,0.13
+27,Brazil,439.41, 12 149,69.65
+28,British Virgin Islands,0.18,2,0
+29,Brunei Darussalam,9.74,127,0.05
+30,Bulgaria,53.2,703,17.23
+31,Burkina Faso,1.93,164,14.5
+32,Burundi,0.21,58,86.79
+33,Cabo Verde,0.43,7,21.23
+34,Cambodia,4.5,250,57.31
+35,Cameroon,5.66,307,70.89
+36,Canada,557.29, 10 431,61.95
+37,Cayman Islands,0.58,8,0
+38,Central African Republic,0.29,23,85.64
+39,Chad,0.54,77,0
+40,Chile,79.41, 1 613,28.01
+41,China,  9 019.52, 127 191,19.75
+42,"China, Hong Kong Special Administrative Region",40.27,585,0
+43,"China, Macao Special Administrative Region",1.17,47,0
+44,Colombia,72.42, 1 513,63
+45,Comoros,0.16,5,11.63
+46,Congo,2.25,102,57.75
+47,Cook Islands,0.07,1,0
+48,Costa Rica,7.84,222,88.74
+49,C?te d'Ivoire,6.45,547,22.82
+50,Croatia,20.92,321,64.28
+51,Cuba,35.92,585,0.66
+52,Cyprus,7.57,82,6.48
+53,Czech Republic,115.07, 1 751,7.07
+54,Democratic People's Republic of Korea,73.58,612,70.18
+55,Democratic Republic of the Congo,3.43,888,99.59
+56,Denmark,45.48,725,33.54
+57,Djibouti,0.47,11,0
+58,Dominica,0.12,2,36.63
+59,Dominican Republic,21.89,339,11.25
+60,Ecuador,35.73,680,47.71
+61,Egypt,220.79, 3 422,8.81
+62,El Salvador,6.68,176,56.45
+63,Equatorial Guinea,6.69,73,6.36
+64,Eritrea,0.52,34,0.55
+65,Estonia,18.43,258,4.18
+66,Ethiopia,7.54, 1 394,99.91
+67,Faeroe Islands,0.57,9,38.57
+68,Falkland Islands (Malvinas),0.06,1,33.33
+69,Fiji,1.24,31,62
+70,Finland,56.4, 1 374,19.54
+71,France,364.82, 10 597,17.02
+72,French Guiana,0.72,13,62
+73,French Polynesia,0.86,12,26.86
+74,Gabon,2.24,99,37.5
+75,Gambia,0.42,14,0
+76,Georgia,7.93,163,82.22
+77,Germany,810.44, 13 261,17.9
+78,Ghana,10.08,316,63.1
+79,Gibraltar,0.45,8,0
+80,Greece,94.25,993,24.8
+81,Greenland,0.71,9,78.13
+82,Grenada,0.25,5,0
+83,Guadeloupe,1.77,33,14.81
+84,Guatemala,11.26,452,49.52
+85,Guinea,2.6,145,48.44
+86,Guinea-Bissau,0.25,29,0
+87,Guyana,1.78,34,0
+88,Haiti,2.21,172,12.76
+89,Honduras,8.41,217,37.76
+90,Hungary,49.86,947,3.26
+91,Iceland,3.33,312,99.97
+92,India,  2 074.34, 33 195,14.97
+93,Indonesia,563.98, 8 754,12.19
+94,Iran (Islamic Republic of),586.6, 9 172,5.71
+95,Iraq,133.65, 2 077,7.87
+96,Ireland,37.72,548,20.92
+97,Israel,69.52,997,0.87
+98,Italy,413.38, 6 530,33.67
+99,Jamaica,7.76,108,5.62
+100,Japan,  1 240.63, 18 984,10.23
+101,Jordan,22.26,325,0.34
+102,Kazakhstan,261.76, 3 548,8.11
+103,Kenya,13.57,873,73.76
+104,Kiribati,0.06,1,0
+105,Kuwait,91.03, 1 475,0
+106,Kyrgyzstan,6.62,167,93.48
+107,Lao People's Democratic Republic,1.2,85,93.29
+108,Latvia,7.75,183,48.83
+109,Lebanon,20.49,289,6.61
+110,Lesotho,2.2,48,100
+111,Liberia,0.89,83,0
+112,Libya,39.02,707,0
+113,Liechtenstein,0.18,3,96.47
+114,Lithuania,14.03,282,41.03
+115,Luxembourg,11.14,168,45.53
+116,Madagascar,2.45,166,50.82
+117,Malawi,1.21,101,89.14
+118,Malaysia,225.69, 3 417,7.75
+119,Maldives,1.1,15,0
+120,Mali,1.25,66,64.77
+121,Malta,2.67,31,1.42
+122,Marshall Islands,0.1,1,0
+123,Martinique,2.45,33,2.61
+124,Mauritania,2.31,51,0
+125,Mauritius,3.92,58,3.53
+126,Mexico,466.55, 7 944,12.91
+127,Micronesia (Federated States of),0.13,2,2.94
+128,Monaco,0.08,475,0
+129,Mongolia,19.08,42,65.58
+130,Montenegro,2.57,1,0
+131,Montserrat,0.08,796,15.89
+132,Morocco,56.54,469,94.63
+133,Mozambique,3.28,682,72.04
+134,Myanmar,10.44,63,95.79
+135,Namibia,2.78,1,0
+136,Nauru,0.05,458,99.68
+137,Nepal,4.33, 3 199,6.32
+138,Netherlands,168.06,51,20.43
+139,New Caledonia,3.85,876,72.87
+140,New Zealand,33.26,149,40.76
+141,Nicaragua,4.9,87,0
+142,Niger,1.42, 5 589,18.39
+143,Nigeria,88.03,0,0
+144,Niue,0.01,...,0
+145,Norway,44.6, 1 388,97.64
+146,Oman,64.85, 1 015,0
+147,Pakistan,163.45, 2 868,31.88
+148,Palau,0.22,3,18.75
+149,Panama,9.67,158,57.51
+150,Papua New Guinea,5.23,144,23.95
+151,Paraguay,5.3,228,100
+152,Peru,53.07,858,51.97
+153,Philippines,82.01, 1 781,26.17
+154,Poland,327.72, 4 121,5.54
+155,Portugal,51.24,899,53.34
+156,Qatar,83.88, 1 396,0
+157,Republic of Korea,589.43, 11 007,2.28
+158,Republic of Moldova,4.98,93,5.08
+159,R?union,4.51,59,28.3
+160,Romania,85.6, 1 339,34.38
+161,Russian Federation,  1 650.27, 30 709,17.29
+162,Rwanda,0.66,95,35.84
+163,Saint Helena,0.01,0,9.09
+164,Saint Kitts and Nevis,0.27,4,0
+165,Saint Lucia,0.41,6,0
+166,Saint Pierre and Miquelon,0.07,1,2.13
+167,Saint Vincent and the Grenadines,0.24,3,16.67
+168,Samoa,0.23,4,31.36
+169,Sao Tome and Principe,0.1,3,10.45
+170,Saudi Arabia,520.28, 7 985,0
+171,Senegal,7.86,154,2
+172,Serbia,49.19,618,27.22
+173,Seychelles,0.6,9,1.98
+174,Sierra Leone,0.9,67,64.02
+175,Singapore,22.39, 1 120,0
+176,Slovakia,37.23,711,20.22
+177,Slovenia,16.18,287,31.86
+178,Solomon Islands,0.2,6,0
+179,Somalia,0.58,126,0
+180,South Africa,477.24, 6 341,1.69
+181,Spain,280.92, 4 923,37.97
+182,Sri Lanka,15.23,388,59.57
+183,State of Palestine,2.25,61,0
+184,Suriname,1.91,34,22.02
+185,Swaziland,1.05,49,40.68
+186,Sweden,48.48, 2 044,46.6
+187,Switzerland,41.85, 1 113,57.75
+188,Syrian Arab Republic,57.67,542,11.57
+189,Tajikistan,2.78,106,99.74
+190,Thailand,303.37, 5 336,4.31
+191,The former Yugoslav Republic of Macedonia,9.34,117,26.14
+192,Timor-Leste,0.18,7,0
+193,Togo,2.1,134,80.18
+194,Tonga,0.1,3,0
+195,Trinidad and Tobago,49.57,824,0
+196,Tunisia,25.64,430,3.49
+197,Turkey,345.73, 4 897,28.54
+198,Turkmenistan,62.22, 1 102,0
+199,Turks and Caicos Islands,0.19,3,0
+200,Uganda,3.8,452,68.02
+201,Ukraine,306.53, 4 844,8.07
+202,United Arab Emirates,178.48, 2 710,0
+203,United Kingdom of Great Britain and Northern Ireland,464.04, 7 920,10.6
+204,United Republic of Tanzania,7.3,994,31.07
+205,United States of America,  5 583.38, 90 838,11.57
+206,Uruguay,7.77,196,71.61
+207,Uzbekistan,114.86, 1 798,21.33
+208,Vanuatu,0.14,3,14.71
+209,Venezuela (Bolivarian Republic of),188.82, 2 871,67.83
+210,Viet Nam,173.21, 2 554,45.32
+211,Wallis and Futuna Islands,0.03,0,0
+212,Yemen,22.3,344,0
+213,Zambia,3.05,400,99.71
+214,Zimbabwe,9.86,480,52.54
