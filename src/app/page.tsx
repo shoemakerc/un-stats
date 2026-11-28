@@ -10,7 +10,7 @@ export default function Home() {
           Who emits, <em>and who has changed.</em>
         </h1>
         <p className="lede">
-          CO₂, energy use and renewable electricity for every country, from 1990 to now. Pick a measure and drag the
+          CO₂, energy, renewable electricity, forests and protected areas for every country, from 1990 to now. Pick a measure and drag the
           year.
         </p>
       </section>

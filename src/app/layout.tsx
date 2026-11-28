@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.appUrl),
   title: `UN Stats · ${site.name}`,
   description:
-    "CO₂ emissions, energy use and renewable electricity for every country since 1990: a map, rankings, and side-by-side comparisons.",
+    "CO₂ emissions, energy use, renewable electricity, forests and protected areas for every country since 1990: a map, rankings, and side-by-side comparisons.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

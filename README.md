@@ -1,6 +1,6 @@
 # UN Stats
 
-CO₂ emissions, energy use and renewable electricity for every country, 1990 to now:
+CO₂ emissions, energy use, renewable electricity, forests and protected areas for every country, 1990 to now:
 **[shoemakerc.github.io/un-stats](https://shoemakerc.github.io/un-stats/)**
 
 It started in 2016 as "UN Environmental Statistics", a Flask and PostgreSQL web app that Joyce Domogalla, Ian Kapelke and I wrote for CS 257: Software Design at Carleton. This is a rebuild for the web with current data and the features that app planned but never got.

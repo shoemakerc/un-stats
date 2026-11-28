@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!country) return {};
   return {
     title: `${country.name} · UN Stats · ${site.name}`,
-    description: `CO₂ emissions, energy use and renewable electricity in ${country.name}, 1990 to now.`,
+    description: `CO₂ emissions, energy use, renewable electricity, forests and protected areas in ${country.name}, 1990 to now.`,
   };
 }
 
